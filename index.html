@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo Arcade — CRUD RAWG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="marquee">
+      <div class="bulbs">
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+      </div>
+      <h1>MEU CATÁLOGO DE JOGOS</h1>
+      <p>
+        Busque jogos na base da RAWG e monte sua coleção pessoal com notas e
+        avaliação própria.
+      </p>
+    </div>
+
+    <div class="config">
+      <div class="status-dot" id="statusDot"></div>
+      <label for="apiKey">Chave da API RAWG:</label>
+      <input type="password" id="apiKey" placeholder="cole sua chave aqui" />
+      <button class="btn-ghost" id="saveKeyBtn" type="button">
+        Salvar chave
+      </button>
+      <a href="https://rawg.io/apidocs" target="_blank" rel="noopener"
+        >Pegar chave grátis ↗</a
+      >
+    </div>
+
+    <main>
+      <section class="block">
+        <div class="block-head">
+          <span class="tag">READ</span>
+          <h2>Buscar jogos (RAWG)</h2>
+        </div>
+        <div class="search-bar">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Ex: Zelda, God of War, Hollow Knight..."
+          />
+          <button class="btn-primary" id="searchBtn" type="button">
+            Buscar
+          </button>
+        </div>
+        <div id="searchStatus"></div>
+        <div class="grid" id="searchResults"></div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <span class="tag">CRUD</span>
+          <h2>Minha coleção</h2>
+          <span class="count" id="collectionCount">0 jogos</span>
+        </div>
+        <div class="grid" id="collectionGrid"></div>
+      </section>
+    </main>
+
+    <footer>
+      Dados de jogos fornecidos pela
+      <a href="https://rawg.io/apidocs" style="color: var(--gold)"
+        >RAWG Video Games Database API</a
+      >. Coleção pessoal salva no navegador (localStorage).
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+2b23f323a54542bba84430486c4fece9
